@@ -1,0 +1,12 @@
+.DS_Store
+
+# macOS app (Swift Package Manager and scripts/build.sh)
+.build/
+.swiftpm/
+macos/build/
+__pycache__/
+
+# Windows app (dotnet and windows/scripts/build.ps1)
+windows/**/bin/
+windows/**/obj/
+windows/dist/

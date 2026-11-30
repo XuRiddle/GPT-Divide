@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ChatGPTMultiAccounts</AssemblyName>
+    <RootNamespace>ChatGPTMultiAccounts</RootNamespace>
+    <ApplicationIcon>D:\Anything\GPT-Divide\.security-review\chatgpt-multi-accounts-d1390ba7e318817c3766d8910e7b9ea6745cbff6\windows\ChatGPTMultiAccounts\Resources\AppIcon.ico</ApplicationIcon>
+    <ApplicationManifest>D:\Anything\GPT-Divide\.security-review\chatgpt-multi-accounts-d1390ba7e318817c3766d8910e7b9ea6745cbff6\windows\ChatGPTMultiAccounts\app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>0.1.0</Version>
+    <Product>ChatGPT Multi-Accounts</Product>
+    <Company>AI Native Lab</Company>
+    <Description>Several ChatGPT accounts at once in the ChatGPT desktop app for Windows</Description>
+    <Copyright>AI Native Lab</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <UseAppHost>false</UseAppHost>
+    <DebugType>none</DebugType>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="D:\Anything\GPT-Divide\.security-review\chatgpt-multi-accounts-d1390ba7e318817c3766d8910e7b9ea6745cbff6\windows\ChatGPTMultiAccounts\App\*.cs" />
+    <Compile Include="D:\Anything\GPT-Divide\.security-review\chatgpt-multi-accounts-d1390ba7e318817c3766d8910e7b9ea6745cbff6\windows\ChatGPTMultiAccounts\Core\*.cs" />
+    <Reference Include="System.Management">
+      <HintPath>D:\Anything\GPT-Divide\.security-review\binary-inspection\System.Management.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <EmbeddedResource Include="D:\Anything\GPT-Divide\.security-review\chatgpt-multi-accounts-d1390ba7e318817c3766d8910e7b9ea6745cbff6\windows\ChatGPTMultiAccounts\Resources\AppIcon.ico" LogicalName="AppIcon.ico" />
+  </ItemGroup>
+</Project>

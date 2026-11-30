@@ -1,0 +1,1370 @@
+{
+  "ChatGPTMultiAccounts.dll": [
+    9703424,
+    225792,
+    167666,
+    1
+  ],
+  "ChatGPTMultiAccounts.runtimeconfig.json": [
+    9871090,
+    468,
+    0,
+    4
+  ],
+  "Microsoft.CSharp.dll": [
+    9871558,
+    1005864,
+    487759,
+    1
+  ],
+  "Microsoft.VisualBasic.Core.dll": [
+    10359317,
+    1247512,
+    592305,
+    1
+  ],
+  "Microsoft.Win32.Primitives.dll": [
+    10951622,
+    15656,
+    9589,
+    1
+  ],
+  "Microsoft.Win32.Registry.dll": [
+    10961211,
+    121128,
+    53813,
+    1
+  ],
+  "System.AppContext.dll": [
+    11015024,
+    15664,
+    9478,
+    1
+  ],
+  "System.Buffers.dll": [
+    11024502,
+    15656,
+    9469,
+    1
+  ],
+  "System.Collections.Concurrent.dll": [
+    11033971,
+    276776,
+    135165,
+    1
+  ],
+  "System.Collections.Immutable.dll": [
+    11169136,
+    837928,
+    360504,
+    1
+  ],
+  "System.Collections.NonGeneric.dll": [
+    11529640,
+    104744,
+    44209,
+    1
+  ],
+  "System.Collections.Specialized.dll": [
+    11573849,
+    104760,
+    47525,
+    1
+  ],
+  "System.Collections.dll": [
+    11621374,
+    260392,
+    123617,
+    1
+  ],
+  "System.ComponentModel.Annotations.dll": [
+    11744991,
+    203048,
+    87911,
+    1
+  ],
+  "System.ComponentModel.DataAnnotations.dll": [
+    11832902,
+    17160,
+    9964,
+    1
+  ],
+  "System.ComponentModel.EventBasedAsync.dll": [
+    11842866,
+    47384,
+    19671,
+    1
+  ],
+  "System.ComponentModel.Primitives.dll": [
+    11862537,
+    80152,
+    35211,
+    1
+  ],
+  "System.ComponentModel.TypeConverter.dll": [
+    11897748,
+    747832,
+    339172,
+    1
+  ],
+  "System.ComponentModel.dll": [
+    12236920,
+    31016,
+    10530,
+    1
+  ],
+  "System.Configuration.dll": [
+    12247450,
+    19720,
+    10538,
+    1
+  ],
+  "System.Console.dll": [
+    12257988,
+    174376,
+    77274,
+    1
+  ],
+  "System.Core.dll": [
+    12335262,
+    23848,
+    12070,
+    1
+  ],
+  "System.Data.Common.dll": [
+    12347332,
+    2861328,
+    1309901,
+    1
+  ],
+  "System.Data.DataSetExtensions.dll": [
+    13657233,
+    16168,
+    9471,
+    1
+  ],
+  "System.Data.dll": [
+    13666704,
+    25352,
+    12535,
+    1
+  ],
+  "System.Diagnostics.Contracts.dll": [
+    13679239,
+    16648,
+    9757,
+    1
+  ],
+  "System.Diagnostics.Debug.dll": [
+    13688996,
+    16168,
+    9663,
+    1
+  ],
+  "System.Diagnostics.DiagnosticSource.dll": [
+    13698659,
+    416016,
+    193521,
+    1
+  ],
+  "System.Diagnostics.FileVersionInfo.dll": [
+    13892180,
+    47368,
+    18753,
+    1
+  ],
+  "System.Diagnostics.Process.dll": [
+    13910933,
+    338216,
+    155908,
+    1
+  ],
+  "System.Diagnostics.StackTrace.dll": [
+    14066841,
+    47368,
+    20260,
+    1
+  ],
+  "System.Diagnostics.TextWriterTraceListener.dll": [
+    14087101,
+    67864,
+    31757,
+    1
+  ],
+  "System.Diagnostics.Tools.dll": [
+    14118858,
+    15648,
+    9577,
+    1
+  ],
+  "System.Diagnostics.TraceSource.dll": [
+    14128435,
+    145696,
+    64275,
+    1
+  ],
+  "System.Diagnostics.Tracing.dll": [
+    14192710,
+    16648,
+    9878,
+    1
+  ],
+  "System.Drawing.Primitives.dll": [
+    14202588,
+    133408,
+    57749,
+    1
+  ],
+  "System.Dynamic.Runtime.dll": [
+    14260337,
+    16680,
+    9825,
+    1
+  ],
+  "System.Formats.Asn1.dll": [
+    14270162,
+    244016,
+    117405,
+    1
+  ],
+  "System.Formats.Tar.dll": [
+    14387567,
+    272648,
+    128680,
+    1
+  ],
+  "System.Globalization.Calendars.dll": [
+    14516247,
+    16160,
+    9689,
+    1
+  ],
+  "System.Globalization.Extensions.dll": [
+    14525936,
+    15648,
+    9561,
+    1
+  ],
+  "System.Globalization.dll": [
+    14535497,
+    16136,
+    9626,
+    1
+  ],
+  "System.IO.Compression.Brotli.dll": [
+    14545123,
+    84232,
+    37829,
+    1
+  ],
+  "System.IO.Compression.FileSystem.dll": [
+    14582952,
+    15656,
+    9369,
+    1
+  ],
+  "System.IO.Compression.ZipFile.dll": [
+    14592321,
+    55608,
+    25796,
+    1
+  ],
+  "System.IO.Compression.dll": [
+    14618117,
+    264456,
+    128774,
+    1
+  ],
+  "System.IO.FileSystem.AccessControl.dll": [
+    14746891,
+    104712,
+    47336,
+    1
+  ],
+  "System.IO.FileSystem.DriveInfo.dll": [
+    14794227,
+    55592,
+    22959,
+    1
+  ],
+  "System.IO.FileSystem.Primitives.dll": [
+    14817186,
+    15656,
+    9561,
+    1
+  ],
+  "System.IO.FileSystem.Watcher.dll": [
+    14826747,
+    88360,
+    41046,
+    1
+  ],
+  "System.IO.FileSystem.dll": [
+    14867793,
+    16136,
+    9661,
+    1
+  ],
+  "System.IO.IsolatedStorage.dll": [
+    14877454,
+    92424,
+    40345,
+    1
+  ],
+  "System.IO.MemoryMappedFiles.dll": [
+    14917799,
+    84264,
+    36998,
+    1
+  ],
+  "System.IO.Pipes.AccessControl.dll": [
+    14954797,
+    16648,
+    9923,
+    1
+  ],
+  "System.IO.Pipes.dll": [
+    14964720,
+    166184,
+    75889,
+    1
+  ],
+  "System.IO.UnmanagedMemoryStream.dll": [
+    15040609,
+    15632,
+    9581,
+    1
+  ],
+  "System.IO.dll": [
+    15050190,
+    16144,
+    9637,
+    1
+  ],
+  "System.Linq.Expressions.dll": [
+    15059827,
+    3676448,
+    1225500,
+    1
+  ],
+  "System.Linq.Parallel.dll": [
+    16285327,
+    805136,
+    330379,
+    1
+  ],
+  "System.Linq.Queryable.dll": [
+    16615706,
+    174392,
+    61000,
+    1
+  ],
+  "System.Linq.dll": [
+    16676706,
+    542984,
+    238554,
+    1
+  ],
+  "System.Memory.dll": [
+    16915260,
+    157976,
+    74059,
+    1
+  ],
+  "System.Net.Http.Json.dll": [
+    16989319,
+    129304,
+    56673,
+    1
+  ],
+  "System.Net.Http.dll": [
+    17045992,
+    1730832,
+    799458,
+    1
+  ],
+  "System.Net.HttpListener.dll": [
+    17845450,
+    551224,
+    260654,
+    1
+  ],
+  "System.Net.Mail.dll": [
+    18106104,
+    432392,
+    205477,
+    1
+  ],
+  "System.Net.NameResolution.dll": [
+    18311581,
+    112936,
+    54020,
+    1
+  ],
+  "System.Net.NetworkInformation.dll": [
+    18365601,
+    157992,
+    72423,
+    1
+  ],
+  "System.Net.Ping.dll": [
+    18438024,
+    96528,
+    45533,
+    1
+  ],
+  "System.Net.Primitives.dll": [
+    18483557,
+    231720,
+    115191,
+    1
+  ],
+  "System.Net.Quic.dll": [
+    18598748,
+    284936,
+    132299,
+    1
+  ],
+  "System.Net.Requests.dll": [
+    18731047,
+    346408,
+    167033,
+    1
+  ],
+  "System.Net.Security.dll": [
+    18898080,
+    669968,
+    302256,
+    1
+  ],
+  "System.Net.ServicePoint.dll": [
+    19200336,
+    47392,
+    19792,
+    1
+  ],
+  "System.Net.Sockets.dll": [
+    19220128,
+    547088,
+    252476,
+    1
+  ],
+  "System.Net.WebClient.dll": [
+    19472604,
+    170248,
+    77782,
+    1
+  ],
+  "System.Net.WebHeaderCollection.dll": [
+    19550386,
+    67880,
+    29600,
+    1
+  ],
+  "System.Net.WebProxy.dll": [
+    19579986,
+    43304,
+    19186,
+    1
+  ],
+  "System.Net.WebSockets.Client.dll": [
+    19599172,
+    100640,
+    46997,
+    1
+  ],
+  "System.Net.WebSockets.dll": [
+    19646169,
+    190760,
+    91730,
+    1
+  ],
+  "System.Net.dll": [
+    19737899,
+    17680,
+    10146,
+    1
+  ],
+  "System.Numerics.Vectors.dll": [
+    19748045,
+    16176,
+    9641,
+    1
+  ],
+  "System.Numerics.dll": [
+    19757686,
+    15656,
+    9426,
+    1
+  ],
+  "System.ObjectModel.dll": [
+    19767112,
+    80136,
+    34958,
+    1
+  ],
+  "System.Private.CoreLib.dll": [
+    19802070,
+    13175080,
+    5600340,
+    1
+  ],
+  "System.Private.DataContractSerialization.dll": [
+    25402410,
+    2083080,
+    900585,
+    1
+  ],
+  "System.Private.Uri.dll": [
+    26302995,
+    260376,
+    138479,
+    1
+  ],
+  "System.Private.Xml.Linq.dll": [
+    26441474,
+    403760,
+    187672,
+    1
+  ],
+  "System.Private.Xml.dll": [
+    26629146,
+    7997736,
+    3516047,
+    1
+  ],
+  "System.Reflection.DispatchProxy.dll": [
+    30145193,
+    76072,
+    34562,
+    1
+  ],
+  "System.Reflection.Emit.ILGeneration.dll": [
+    30179755,
+    16168,
+    9667,
+    1
+  ],
+  "System.Reflection.Emit.Lightweight.dll": [
+    30189422,
+    16184,
+    9614,
+    1
+  ],
+  "System.Reflection.Emit.dll": [
+    30199036,
+    129296,
+    60175,
+    1
+  ],
+  "System.Reflection.Extensions.dll": [
+    30259211,
+    15672,
+    9544,
+    1
+  ],
+  "System.Reflection.Metadata.dll": [
+    30268755,
+    1116472,
+    482169,
+    1
+  ],
+  "System.Reflection.Primitives.dll": [
+    30750924,
+    16168,
+    9753,
+    1
+  ],
+  "System.Reflection.TypeExtensions.dll": [
+    30760677,
+    43272,
+    16575,
+    1
+  ],
+  "System.Reflection.dll": [
+    30777252,
+    16680,
+    9851,
+    1
+  ],
+  "System.Resources.Reader.dll": [
+    30787103,
+    15656,
+    9487,
+    1
+  ],
+  "System.Resources.ResourceManager.dll": [
+    30796590,
+    16144,
+    9607,
+    1
+  ],
+  "System.Resources.Writer.dll": [
+    30806197,
+    51496,
+    24110,
+    1
+  ],
+  "System.Runtime.CompilerServices.Unsafe.dll": [
+    30830307,
+    15656,
+    9489,
+    1
+  ],
+  "System.Runtime.CompilerServices.VisualC.dll": [
+    30839796,
+    31008,
+    11211,
+    1
+  ],
+  "System.Runtime.Extensions.dll": [
+    30851007,
+    18184,
+    10377,
+    1
+  ],
+  "System.Runtime.Handles.dll": [
+    30861384,
+    15656,
+    9581,
+    1
+  ],
+  "System.Runtime.InteropServices.JavaScript.dll": [
+    30870965,
+    51464,
+    17942,
+    1
+  ],
+  "System.Runtime.InteropServices.RuntimeInformation.dll": [
+    30888907,
+    15664,
+    9529,
+    1
+  ],
+  "System.Runtime.InteropServices.dll": [
+    30898436,
+    96544,
+    43993,
+    1
+  ],
+  "System.Runtime.Intrinsics.dll": [
+    30942429,
+    17192,
+    10043,
+    1
+  ],
+  "System.Runtime.Loader.dll": [
+    30952472,
+    16152,
+    9703,
+    1
+  ],
+  "System.Runtime.Numerics.dll": [
+    30962175,
+    330040,
+    160115,
+    1
+  ],
+  "System.Runtime.Serialization.Formatters.dll": [
+    31122290,
+    309544,
+    152518,
+    1
+  ],
+  "System.Runtime.Serialization.Json.dll": [
+    31274808,
+    16136,
+    9618,
+    1
+  ],
+  "System.Runtime.Serialization.Primitives.dll": [
+    31284426,
+    39208,
+    15573,
+    1
+  ],
+  "System.Runtime.Serialization.Xml.dll": [
+    31299999,
+    17192,
+    9974,
+    1
+  ],
+  "System.Runtime.Serialization.dll": [
+    31309973,
+    17160,
+    9906,
+    1
+  ],
+  "System.Runtime.dll": [
+    31319879,
+    43824,
+    18130,
+    1
+  ],
+  "System.Security.AccessControl.dll": [
+    31338009,
+    231696,
+    108816,
+    1
+  ],
+  "System.Security.Claims.dll": [
+    31446825,
+    100632,
+    43636,
+    1
+  ],
+  "System.Security.Cryptography.Algorithms.dll": [
+    31490461,
+    17680,
+    10109,
+    1
+  ],
+  "System.Security.Cryptography.Cng.dll": [
+    31500570,
+    16656,
+    9845,
+    1
+  ],
+  "System.Security.Cryptography.Csp.dll": [
+    31510415,
+    16168,
+    9724,
+    1
+  ],
+  "System.Security.Cryptography.Encoding.dll": [
+    31520139,
+    16144,
+    9640,
+    1
+  ],
+  "System.Security.Cryptography.OpenSsl.dll": [
+    31529779,
+    15640,
+    9596,
+    1
+  ],
+  "System.Security.Cryptography.Primitives.dll": [
+    31539375,
+    16176,
+    9701,
+    1
+  ],
+  "System.Security.Cryptography.X509Certificates.dll": [
+    31549076,
+    17160,
+    10053,
+    1
+  ],
+  "System.Security.Cryptography.dll": [
+    31559129,
+    2050352,
+    872347,
+    1
+  ],
+  "System.Security.Principal.Windows.dll": [
+    32431476,
+    186648,
+    89615,
+    1
+  ],
+  "System.Security.Principal.dll": [
+    32521091,
+    15648,
+    9555,
+    1
+  ],
+  "System.Security.SecureString.dll": [
+    32530646,
+    15656,
+    9570,
+    1
+  ],
+  "System.Security.dll": [
+    32540216,
+    18728,
+    10392,
+    1
+  ],
+  "System.ServiceModel.Web.dll": [
+    32550608,
+    17160,
+    9915,
+    1
+  ],
+  "System.ServiceProcess.dll": [
+    32560523,
+    16136,
+    9658,
+    1
+  ],
+  "System.Text.Encoding.CodePages.dll": [
+    32570181,
+    862504,
+    585417,
+    1
+  ],
+  "System.Text.Encoding.Extensions.dll": [
+    33155598,
+    16136,
+    9607,
+    1
+  ],
+  "System.Text.Encoding.dll": [
+    33165205,
+    16168,
+    9610,
+    1
+  ],
+  "System.Text.Encodings.Web.dll": [
+    33174815,
+    133432,
+    57244,
+    1
+  ],
+  "System.Text.Json.dll": [
+    33232059,
+    1501456,
+    640617,
+    1
+  ],
+  "System.Text.RegularExpressions.dll": [
+    33872676,
+    1022232,
+    483372,
+    1
+  ],
+  "System.Threading.Channels.dll": [
+    34356048,
+    133424,
+    61923,
+    1
+  ],
+  "System.Threading.Overlapped.dll": [
+    34417971,
+    16168,
+    9688,
+    1
+  ],
+  "System.Threading.Tasks.Dataflow.dll": [
+    34427659,
+    489776,
+    222840,
+    1
+  ],
+  "System.Threading.Tasks.Extensions.dll": [
+    34650499,
+    16136,
+    9666,
+    1
+  ],
+  "System.Threading.Tasks.Parallel.dll": [
+    34660165,
+    133416,
+    60778,
+    1
+  ],
+  "System.Threading.Tasks.dll": [
+    34720943,
+    17176,
+    9973,
+    1
+  ],
+  "System.Threading.Thread.dll": [
+    34730916,
+    16168,
+    9714,
+    1
+  ],
+  "System.Threading.ThreadPool.dll": [
+    34740630,
+    16144,
+    9622,
+    1
+  ],
+  "System.Threading.Timer.dll": [
+    34750252,
+    15656,
+    9503,
+    1
+  ],
+  "System.Threading.dll": [
+    34759755,
+    84232,
+    40024,
+    1
+  ],
+  "System.Transactions.Local.dll": [
+    34799779,
+    661808,
+    265012,
+    1
+  ],
+  "System.Transactions.dll": [
+    35064791,
+    16688,
+    9785,
+    1
+  ],
+  "System.ValueTuple.dll": [
+    35074576,
+    15640,
+    9551,
+    1
+  ],
+  "System.Web.HttpUtility.dll": [
+    35084127,
+    59656,
+    28561,
+    1
+  ],
+  "System.Web.dll": [
+    35112688,
+    15648,
+    9506,
+    1
+  ],
+  "System.Windows.dll": [
+    35122194,
+    16168,
+    9653,
+    1
+  ],
+  "System.Xml.Linq.dll": [
+    35131847,
+    16168,
+    9617,
+    1
+  ],
+  "System.Xml.ReaderWriter.dll": [
+    35141464,
+    22312,
+    11495,
+    1
+  ],
+  "System.Xml.Serialization.dll": [
+    35152959,
+    16696,
+    9655,
+    1
+  ],
+  "System.Xml.XDocument.dll": [
+    35162614,
+    16144,
+    9772,
+    1
+  ],
+  "System.Xml.XPath.XDocument.dll": [
+    35172386,
+    31016,
+    10370,
+    1
+  ],
+  "System.Xml.XPath.dll": [
+    35182756,
+    16168,
+    9706,
+    1
+  ],
+  "System.Xml.XmlDocument.dll": [
+    35192462,
+    16184,
+    9748,
+    1
+  ],
+  "System.Xml.XmlSerializer.dll": [
+    35202210,
+    18232,
+    10267,
+    1
+  ],
+  "System.Xml.dll": [
+    35212477,
+    23816,
+    11706,
+    1
+  ],
+  "System.dll": [
+    35224183,
+    50448,
+    19553,
+    1
+  ],
+  "mscorlib.dll": [
+    35243736,
+    59688,
+    22516,
+    1
+  ],
+  "netstandard.dll": [
+    35266252,
+    101168,
+    33275,
+    1
+  ],
+  "Accessibility.dll": [
+    35299527,
+    21264,
+    11889,
+    1
+  ],
+  "DirectWriteForwarder.dll": [
+    35311416,
+    502056,
+    231854,
+    1
+  ],
+  "Microsoft.VisualBasic.Forms.dll": [
+    35543270,
+    248096,
+    111551,
+    1
+  ],
+  "Microsoft.VisualBasic.dll": [
+    35654821,
+    19232,
+    10880,
+    1
+  ],
+  "Microsoft.Win32.Registry.AccessControl.dll": [
+    35665701,
+    35080,
+    12585,
+    1
+  ],
+  "Microsoft.Win32.SystemEvents.dll": [
+    35678286,
+    96560,
+    45470,
+    1
+  ],
+  "PresentationCore.dll": [
+    35723756,
+    8542504,
+    3606341,
+    1
+  ],
+  "PresentationFramework-SystemCore.dll": [
+    39330097,
+    39208,
+    16279,
+    1
+  ],
+  "PresentationFramework-SystemData.dll": [
+    39346376,
+    35088,
+    14208,
+    1
+  ],
+  "PresentationFramework-SystemDrawing.dll": [
+    39360584,
+    35088,
+    13580,
+    1
+  ],
+  "PresentationFramework-SystemXml.dll": [
+    39374164,
+    35080,
+    14417,
+    1
+  ],
+  "PresentationFramework-SystemXmlLinq.dll": [
+    39388581,
+    30984,
+    11341,
+    1
+  ],
+  "PresentationFramework.Aero.dll": [
+    39399922,
+    444704,
+    148862,
+    1
+  ],
+  "PresentationFramework.Aero2.dll": [
+    39548784,
+    448824,
+    151047,
+    1
+  ],
+  "PresentationFramework.AeroLite.dll": [
+    39699831,
+    239888,
+    77188,
+    1
+  ],
+  "PresentationFramework.Classic.dll": [
+    39777019,
+    272648,
+    92324,
+    1
+  ],
+  "PresentationFramework.Luna.dll": [
+    39869343,
+    669960,
+    191439,
+    1
+  ],
+  "PresentationFramework.Royale.dll": [
+    40060782,
+    334096,
+    110303,
+    1
+  ],
+  "PresentationFramework.dll": [
+    40171085,
+    16128296,
+    7079507,
+    1
+  ],
+  "PresentationUI.dll": [
+    47250592,
+    1288488,
+    533628,
+    1
+  ],
+  "ReachFramework.dll": [
+    47784220,
+    1603848,
+    702869,
+    1
+  ],
+  "System.CodeDom.dll": [
+    48487089,
+    489736,
+    208627,
+    1
+  ],
+  "System.Configuration.ConfigurationManager.dll": [
+    48695716,
+    1075472,
+    489839,
+    1
+  ],
+  "System.Design.dll": [
+    49185555,
+    22320,
+    11665,
+    1
+  ],
+  "System.Diagnostics.EventLog.Messages.dll": [
+    49197220,
+    801056,
+    11467,
+    1
+  ],
+  "System.Diagnostics.EventLog.dll": [
+    49208687,
+    387336,
+    173131,
+    1
+  ],
+  "System.Diagnostics.PerformanceCounter.dll": [
+    49381818,
+    289040,
+    137257,
+    1
+  ],
+  "System.DirectoryServices.dll": [
+    49519075,
+    1046792,
+    467563,
+    1
+  ],
+  "System.Drawing.Common.dll": [
+    49986638,
+    1530128,
+    554946,
+    1
+  ],
+  "System.Drawing.Design.dll": [
+    50541584,
+    15648,
+    9575,
+    1
+  ],
+  "System.Drawing.dll": [
+    50551159,
+    21768,
+    11577,
+    1
+  ],
+  "System.IO.Packaging.dll": [
+    50562736,
+    293144,
+    129349,
+    1
+  ],
+  "System.Printing.dll": [
+    50692085,
+    977192,
+    407938,
+    1
+  ],
+  "System.Resources.Extensions.dll": [
+    51100023,
+    137512,
+    62604,
+    1
+  ],
+  "System.Security.Cryptography.Pkcs.dll": [
+    51162627,
+    760072,
+    337441,
+    1
+  ],
+  "System.Security.Cryptography.ProtectedData.dll": [
+    51500068,
+    55592,
+    24143,
+    1
+  ],
+  "System.Security.Cryptography.Xml.dll": [
+    51524211,
+    456968,
+    204130,
+    1
+  ],
+  "System.Security.Permissions.dll": [
+    51728341,
+    186632,
+    72886,
+    1
+  ],
+  "System.Threading.AccessControl.dll": [
+    51801227,
+    84264,
+    35153,
+    1
+  ],
+  "System.Windows.Controls.Ribbon.dll": [
+    51836380,
+    1452304,
+    530062,
+    1
+  ],
+  "System.Windows.Extensions.dll": [
+    52366442,
+    117024,
+    52398,
+    1
+  ],
+  "System.Windows.Forms.Design.Editors.dll": [
+    52418840,
+    16648,
+    9827,
+    1
+  ],
+  "System.Windows.Forms.Design.dll": [
+    52428667,
+    5564728,
+    1680291,
+    1
+  ],
+  "System.Windows.Forms.Primitives.dll": [
+    54108958,
+    3012896,
+    969696,
+    1
+  ],
+  "System.Windows.Forms.dll": [
+    55078654,
+    13564200,
+    4766431,
+    1
+  ],
+  "System.Windows.Input.Manipulations.dll": [
+    59845085,
+    137520,
+    63101,
+    1
+  ],
+  "System.Windows.Presentation.dll": [
+    59908186,
+    31016,
+    11604,
+    1
+  ],
+  "System.Xaml.dll": [
+    59919790,
+    1423640,
+    630074,
+    1
+  ],
+  "UIAutomationClient.dll": [
+    60549864,
+    416024,
+    186598,
+    1
+  ],
+  "UIAutomationClientSideProviders.dll": [
+    60736462,
+    870704,
+    400004,
+    1
+  ],
+  "UIAutomationProvider.dll": [
+    61136466,
+    59688,
+    21748,
+    1
+  ],
+  "UIAutomationTypes.dll": [
+    61158214,
+    313608,
+    121345,
+    1
+  ],
+  "WindowsBase.dll": [
+    61279559,
+    2255112,
+    964468,
+    1
+  ],
+  "WindowsFormsIntegration.dll": [
+    62244027,
+    211224,
+    93549,
+    1
+  ],
+  "D3DCompiler_47_cor3.dll": [
+    62337576,
+    4916840,
+    2132698,
+    2
+  ],
+  "PenImc_cor3.dll": [
+    64470274,
+    157960,
+    74114,
+    2
+  ],
+  "PresentationNative_cor3.dll": [
+    64544388,
+    1235752,
+    582485,
+    2
+  ],
+  "vcruntime140_cor3.dll": [
+    65126873,
+    124544,
+    60515,
+    2
+  ],
+  "wpfgfx_cor3.dll": [
+    65187388,
+    1951528,
+    858712,
+    2
+  ],
+  "System.Management.dll": [
+    66046100,
+    311984,
+    109355,
+    1
+  ],
+  "ChatGPTMultiAccounts.deps.json": [
+    66155455,
+    35691,
+    0,
+    3
+  ]
+}
